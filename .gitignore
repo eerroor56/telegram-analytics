@@ -1,0 +1,30 @@
+# Переменные окружения и секреты
+.env
+
+# Сессия Telegram (Telethon / Pyrogram)
+*.session
+*.session-journal
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python и временные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Сгенерированные временные файлы и графики
+temp_charts/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Настройки IDE (PyCharm / Rider / VS Code)
+.idea/
+.vscode/
+*.suo
+*.user

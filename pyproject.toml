@@ -1,0 +1,16 @@
+[project]
+name = "telegram-analytics"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.31.0",
+    "dotenv>=0.9.9",
+    "matplotlib>=3.11.1",
+    "pandas>=3.0.5",
+    "pandas-stubs~=3.0.5",
+    "pilmoji>=2.0.5",
+    "plotly>=7.0.0",
+    "seaborn>=0.13.2",
+    "streamlit>=1.62.0",
+    "telethon>=1.44.0",
+]
